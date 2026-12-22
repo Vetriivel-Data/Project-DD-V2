@@ -1,0 +1,7 @@
+streamlit[auth]
+pandas
+numpy
+matplotlib
+plotly
+Pillow
+wordcloud
