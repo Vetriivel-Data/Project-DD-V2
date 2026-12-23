@@ -1,4 +1,4 @@
-# Run command : python -m streamlit run app.py
+# Run command : python -m streamlit run WEB.py
 #
 # Keep a file named  logo.png  in the same folder as this app.py.
 # It is used as the browser-tab icon and as the header / sidebar logo.
